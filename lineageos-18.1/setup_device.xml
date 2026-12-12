@@ -37,6 +37,29 @@
   <remove-project name="platform/external/wayland-protocols" />
   <remove-project name="platform/packages/apps/SampleLocationAttribution" />
 
+  <!-- Build-only: infrastructure, SDK samples, and emulator tooling. -->
+  <remove-project name="platform/developers/build" />
+  <remove-project name="platform/prebuilts/android-emulator" />
+  <remove-project name="LineageOS/charter" />
+  <remove-project name="LineageOS/contributors-cloud-generator" />
+  <remove-project name="LineageOS/cm_crowdin" />
+  <remove-project name="LineageOS/hudson" />
+  <remove-project name="LineageOS/mirror" />
+  <remove-project name="LineageOS/scripts" />
+  <remove-project name="LineageOS/slackbot" />
+  <remove-project name="LineageOS/www" />
+  <remove-project name="LineageOS/lineage_wiki" />
+
+  <!-- Darwin-only prebuilts; this tree builds on Linux. -->
+  <remove-project path="prebuilts/clang/host/darwin-x86" />
+  <remove-project path="prebuilts/gcc/darwin-x86/aarch64/aarch64-linux-android-4.9" />
+  <remove-project path="prebuilts/gcc/darwin-x86/arm/arm-linux-androideabi-4.9" />
+  <remove-project path="prebuilts/gcc/darwin-x86/host/i686-apple-darwin-4.2.1" />
+  <remove-project path="prebuilts/gcc/darwin-x86/x86/x86_64-linux-android-4.9" />
+  <remove-project path="prebuilts/gdb/darwin-x86" />
+  <remove-project path="prebuilts/python/darwin-x86/2.7.5" />
+  <remove-project path="prebuilts/go/darwin-x86" />
+
   <!-- Personal -->
   <remove-project name="LineageOS/android_frameworks_base" />
   <project path="frameworks/base" name="bimuafaq/android_frameworks_base" groups="pdk-cw-fs,pdk-fs" remote="github" revision="lineage-18.1" />
