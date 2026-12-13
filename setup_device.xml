@@ -9,6 +9,22 @@
   <!-- Remove -->
   <remove-project name="device/google/cuttlefish" />
   <remove-project name="device/google/cuttlefish_kernel" />
+
+  <remove-project name="device/generic/mini-emulator-arm64" />
+  <remove-project name="device/generic/mini-emulator-armv7-a-neon" />
+  <remove-project name="device/generic/mini-emulator-x86" />
+  <remove-project name="device/generic/mini-emulator-x86_64" />
+  <remove-project name="device/generic/qemu" />
+  <remove-project name="platform/prebuilts/fuchsia_sdk" />
+  <remove-project name="platform/prebuilts/qemu-kernel" />
+
+  <remove-project name="LineageOS/android_packages_apps_Jelly" />
+
+  <remove-project name="LineageOS/android_external_chromium-webview_patches" />
+  <remove-project name="LineageOS/android_external_chromium-webview_prebuilt_arm" />
+  <remove-project name="LineageOS/android_external_chromium-webview_prebuilt_arm64" />
+  <remove-project name="LineageOS/android_external_chromium-webview_prebuilt_x86" />
+  <remove-project name="LineageOS/android_external_chromium-webview_prebuilt_x86_64" />
   
   <remove-project name="LineageOS/android_device_generic_goldfish" />
   <remove-project name="LineageOS/android_device_generic_goldfish-opengl" />
